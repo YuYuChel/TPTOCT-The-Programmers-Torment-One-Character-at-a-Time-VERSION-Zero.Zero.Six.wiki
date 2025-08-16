@@ -1,5 +1,2 @@
 # Welcome To The TPTOCT Wiki!
-Get
-\> hello
-\> Rendering
-\> Hello
+**Please Star!**
